@@ -1,0 +1,66 @@
+Type T for 10 dollars, S for singles, D for dimes and P for pennies.
+t
+Current price: $10.00 
+Current amount of overflows: 0
+Type T for 10 dollars, S for singles, D for dimes and P for pennies.
+s
+Current price: $11.00 
+Current amount of overflows: 0
+Type T for 10 dollars, S for singles, D for dimes and P for pennies.
+D
+Current price: $11.10 
+Current amount of overflows: 0
+Type T for 10 dollars, S for singles, D for dimes and P for pennies.
+p
+Current price: $11.11 
+Current amount of overflows: 0
+Type T for 10 dollars, S for singles, D for dimes and P for pennies.
+t
+Current price: $21.11 
+Current amount of overflows: 0
+Type T for 10 dollars, S for singles, D for dimes and P for pennies.
+t
+Current price: $31.11 
+Current amount of overflows: 0
+Type T for 10 dollars, S for singles, D for dimes and P for pennies.
+t
+Current price: $41.11 
+Current amount of overflows: 0
+Type T for 10 dollars, S for singles, D for dimes and P for pennies.
+t
+Current price: $51.11 
+Current amount of overflows: 0
+Type T for 10 dollars, S for singles, D for dimes and P for pennies.
+t
+Current price: $61.11 
+Current amount of overflows: 0
+Type T for 10 dollars, S for singles, D for dimes and P for pennies.
+t
+Current price: $71.11 
+Current amount of overflows: 0
+Type T for 10 dollars, S for singles, D for dimes and P for pennies.
+t
+Current price: $81.11 
+Current amount of overflows: 0
+Type T for 10 dollars, S for singles, D for dimes and P for pennies.
+t
+Current price: $91.11 
+Current amount of overflows: 0
+Type T for 10 dollars, S for singles, D for dimes and P for pennies.
+t
+Current price: $0.00 
+Current amount of overflows: 1
+Type T for 10 dollars, S for singles, D for dimes and P for pennies.
+p
+Current price: $0.01 
+Current amount of overflows: 1
+Type T for 10 dollars, S for singles, D for dimes and P for pennies.
+p
+Current price: $0.02 
+Current amount of overflows: 1
+Type T for 10 dollars, S for singles, D for dimes and P for pennies.
+p
+Current price: $0.03 
+Current amount of overflows: 1
+Type T for 10 dollars, S for singles, D for dimes and P for pennies.
+exit
